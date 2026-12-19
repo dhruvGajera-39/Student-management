@@ -11,7 +11,7 @@ function App() {
   const [course, setCourse] = useState('')
   const [isEdit, setIsEdit] = useState(false)
   const [editID, setEditID] = useState('')
-  const BASE_URL = 'https://student-management-cdf9.onrender.com'
+  const BASE_URL = import.meta.env.VITE_API_URL || 'https://student-management-cdf9.onrender.com'
   
   async function fetchAllStudents() {
     const responce = await axios.get(`${BASE_URL}/students`)          // print result 2 times
